@@ -1,0 +1,14 @@
+{
+  "name": "study-mate",
+  "version": "1.0.0",
+  "description": "Study Mate - Premium AI-Powered Personal Study Agent for College Students",
+  "private": true,
+  "scripts": {
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm start --prefix server"
+  }
+}
